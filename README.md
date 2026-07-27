@@ -11,6 +11,12 @@ Built with YOLOv8 (object detection) and ByteTrack (multi-object tracking).
 - **Tracks** cars across frames with stable IDs (ByteTrack)
 - **Demo mode** that auto-pauses on strong multi-car detections so labels are readable
 
+## Demo
+
+![F1 detection and tracking demo](assets/demo.png)
+
+*The model detecting and tracking F1 cars by team (demo footage source: YouTube, for demonstration only).*
+
 ## Teams recognized
 
 Alfa Romeo, AlphaTauri, Alpine, Aston Martin, Ferrari, Haas, McLaren, Mercedes, Red Bull Racing, Williams
