@@ -1,5 +1,8 @@
 # F1 Vision — Formula 1 Team Detection & Tracking
 
+<a href="https://github.com/lesliesam96"><img src="https://raw.githubusercontent.com/lesliesam96/lesliesam96/8435982063e13874a747ebf7523bd88e718faa98/assets/samanthapeak-banner.png" width="640" alt="SamanthaPeak — Intelligence. Engineered for Trust."></a>
+
+
 A computer vision system that detects Formula 1 cars in images and video, identifies each car's team by its livery, and tracks cars across video frames.
 
 Built with YOLOv8 (object detection) and ByteTrack (multi-object tracking).
